@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清视频转免费版网站_在线视频转码工具_免费视频压缩转码平台</title>
+<meta name="description" content="高清视频转免费版网站提供在线视频转码、高清视频压缩、格式转换与码率优化服务，免费试用核心功能，支持多种常见格式与批量处理。">
+<meta name="keywords" content="高清视频转免费版网站,视频转码,视频压缩,格式转换,在线转码">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1a6f8f;
+  --brand-3:#2fa8a0;
+  --accent:#f2a13b;
+  --ink:#1c2b33;
+  --ink-2:#43555f;
+  --line:#d8e2e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(15,61,92,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin:0 auto}
+.wrap{padding:clamp(2rem,5vw,4rem) 0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.02rem;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;letter-spacing:.5px;
+}
+.logo::before{
+  content:"";width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;font-size:.95rem}
+nav a{color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);outline:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0f3d5c 0%,#1a6f8f 55%,#2fa8a0 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,161,59,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.4rem,6vw,4.4rem) 0;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);color:#fff;letter-spacing:.5px}
+.hero p{color:rgba(255,255,255,.88);font-size:1.03rem;max-width:38em}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:99px;margin-bottom:1rem;color:#fff;
+}
+.badge b{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:none;
+}
+.btn-primary{background:var(--accent);color:#33210a;box-shadow:0 8px 20px rgba(242,161,59,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,161,59,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn:focus-visible{outline:3px solid #ffe0b0;outline-offset:2px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--brand-2)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,61,92,.16)}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfe8ee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.92rem;margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-2);background:#e6f2f7;
+  border-radius:99px;padding:.15rem .7rem;align-self:flex-start;font-weight:700;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.85rem;color:var(--ink-2)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.on{background:var(--brand-3);color:#fff;border-color:var(--brand-3)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.4rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:99px;padding:.35rem .5rem .35rem 1rem;
+}
+.search input{border:none;outline:none;font-size:.9rem;font-family:inherit;width:12rem;color:var(--ink)}
+.search button{background:var(--brand-2);color:#fff;border:none;border-radius:99px;padding:.38rem .95rem;font-size:.85rem;cursor:pointer}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px}
+
+/* capability */
+.feature-row{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.feature-list{display:grid;gap:1rem}
+.feature-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:.9rem 1.1rem;box-shadow:var(--shadow);
+}
+.feature-item h3{margin-bottom:.2rem;font-size:1rem}
+.feature-item p{margin:0;font-size:.9rem}
+.quote-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.quote-img img{aspect-ratio:4/3;object-fit:cover}
+figcaption{font-size:.82rem;color:var(--ink-2);padding-top:.5rem}
+
+/* process */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:1rem 0 .3rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px;margin:0 auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;
+  box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 1.1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-3);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{padding:0 1.1rem 1rem;margin:0;font-size:.92rem}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:10px}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,61,92,.14)}
+.article .meta{font-size:.78rem;color:var(--brand-3);font-weight:700;letter-spacing:.5px}
+.article h3{font-size:1rem;margin:.35rem 0 .4rem}
+.article p{font-size:.9rem;margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0f3d5c,#1a6f8f);
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);color:#fff;text-align:center;
+  box-shadow:0 18px 40px rgba(15,61,92,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.85);max-width:46em;margin:0 auto 1.3rem}
+
+/* footer */
+footer.site{background:#0c2c42;color:#c9d9e3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9fb6c4}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0f3d5c;color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(15,61,92,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cols-3,.article-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 0;display:none;box-shadow:0 12px 24px rgba(15,61,92,.12);
+  }
+  nav ul.open{display:flex}
+  nav ul li a{display:block;padding:.75rem 6vw;border-bottom:none;font-size:.95rem}
+  .burger{display:flex}
+  .cols-3,.cols-2,.article-grid,.steps,.stats,.foot-grid{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .wrap{padding:1.8rem 0}
+  .hero-grid{padding:1.8rem 0 2.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container navbar">
+    <a class="logo" href="#top">高清视频转免费版网站</a>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false" aria-controls="navMenu"><span></span></button>
+    <nav aria-label="主导航">
+      <ul id="navMenu">
+        <li><a href="#services">转码服务</a></li>
+        <li><a href="#features">功能亮点</a></li>
+        <li><a href="#process">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">技术资讯</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><b></b>在线转码 · 免费试用核心功能 · 无需安装客户端</span>
+        <h1>高清视频转免费版网站：在线完成视频转码与高清压缩</h1>
+        <p>高清视频转免费版网站为创作者、电商团队与教育机构提供浏览器端的视频处理能力。上传素材后即可完成格式转换、码率优化与分辨率调整，在尽量保留画质的前提下控制文件体积，让高清内容更快上传、更顺畅播放。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#services">查看可用转码方案</a>
+          <a class="btn btn-ghost" href="#process">了解使用流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=80" alt="高清视频转免费版网站的在线转码工作台界面演示" loading="eager" width="1000" height="688">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="平台运行数据">
+      <div class="stat"><strong>18+</strong><span>常见输入格式支持</span></div>
+      <div class="stat"><strong>6 档</strong><span>清晰度输出可选</span></div>
+      <div class="stat"><strong>3 步</strong><span>完成一次转码</span></div>
+      <div class="stat"><strong>24h</strong><span>免费任务自动清理</span></div>
+    </div>
+  </div>
+
+  <section class="wrap" id="services">
+    <div class="container">
+      <h2>清晰的转码服务矩阵</h2>
+      <p>不同来源的视频往往带着不同的封装格式与编码参数。高清视频转免费版网站把常用需求拆成独立的服务入口，你可以按素材类型、目标平台和交付要求选择对应的转码方案，而不必反复尝试参数组合。</p>
+
+      <div class="filter-bar" role="group" aria-label="服务分类筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="format" type="button">格式转换</button>
+        <button class="chip" data-filter="compress" type="button">高清压缩</button>
+        <button class="chip" data-filter="platform" type="button">平台适配</button>
+        <button class="chip" data-filter="batch" type="button">批量处理</button>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索转码场景关键词" aria-label="搜索转码场景">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid cols-3" id="serviceGrid">
+        <article class="card" data-cat="format" data-key="mp4 转换 封装 兼容">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=700&q=80" alt="将多种视频格式转换为通用 MP4 封装的操作示意" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">格式转换</span>
+            <h3>封装格式互转</h3>
+            <p>支持 MKV、MOV、AVI、WEBM 等常见封装之间的无损或轻量转码，输出标准的 MP4 与 H.264 组合，兼容电脑、手机与智能电视播放。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="compress" data-key="压缩 体积 码率 crf 画质">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=700&q=80" alt="高清视频压缩前后的文件体积对比与码率设置界面" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">高清压缩</span>
+            <h3>可控码率压缩</h3>
+            <p>通过恒定质量与平均码率两种模式压缩高清视频，页面会给出预估体积，避免导出后才发现超出上传限制，也便于控制存储成本。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">204</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="platform" data-key="竖屏 短视频 平台 适配 分辨率">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=80" alt="为不同平台调整横屏与竖屏分辨率比例的视频画面" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">平台适配</span>
+            <h3>平台规格适配</h3>
+            <p>按横屏、竖屏与方形三种画幅批量输出，自动补齐安全区并匹配推荐分辨率，减少二次裁切带来的画质损失与边缘黑边问题。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">167</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="batch" data-key="批量 队列 多文件 任务 管理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="批量视频转码任务队列与进度条展示" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">批量处理</span>
+            <h3>队列式批量转码</h3>
+            <p>一次拖入多个素材，按统一参数排队处理，页面实时展示每个任务的进度与剩余时间，完成后统一打包下载，适合团队协作交付。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">143</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="compress" data-key="音频 分离 提取 音轨">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=80" alt="从高清视频中提取音轨并转换音频格式的示意画面" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">音轨处理</span>
+            <h3>音轨提取与重编码</h3>
+            <p>从视频中单独导出音轨，或在转码时统一采样率与声道数，解决多素材混剪时音画不同步、声道格式混乱等常见问题。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="format" data-key="高清 4K 分辨率 缩放到 1080p">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=700&q=80" alt="4K 高清素材缩放为 1080p 后的画面清晰度对比" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">分辨率缩放</span>
+            <h3>4K 至 1080p 降采样</h3>
+            <p>对高分辨率原始素材做智能降采样，保留细节纹理的同时显著降低解码压力，让中端设备也能流畅播放与剪辑。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该服务">👍 <span class="like-count">221</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏该服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关转码场景，请更换关键词后重试，例如“压缩”“批量”或“竖屏”。</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="features" style="background:#eaf3f7">
+    <div class="container feature-row">
+      <div>
+        <h2>为什么选择高清视频转免费版网站</h2>
+        <p>很多转码工具在“方便”和“可控”之间只能选其一。我们的思路是把关键参数暴露给用户，同时把复杂的编码决策收进预设里，让第一次使用的人也能得到稳定的结果，也让专业用户能够精细调整。</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <h3>免费额度清晰透明</h3>
+            <p>核心的格式转换与压缩功能开放免费使用，每日额度与文件大小限制在任务开始前直接显示，不会出现导出前才提示付费的情况。</p>
+          </div>
+          <div class="feature-item">
+            <h3>浏览器端即时预览</h3>
+            <p>转码前可截取关键帧预览，观察暗部噪点、运动模糊与文字边缘，判断当前码率是否足够，减少反复导出的等待时间。</p>
+          </div>
+          <div class="feature-item">
+            <h3>双重编码方案自动择优</h3>
+            <p>依据素材时长与分辨率，在速度优先与画质优先两种策略中给出建议，用户可一键切换，也可手动指定档位覆盖默认值。</p>
+          </div>
+          <div class="feature-item">
+            <h3>文件临时保存不留存</h3>
+            <p>源文件与产物在任务完成后的有限时间内被自动清除，下载链接有时效限制，降低素材外泄风险，适合商用项目交付。</p>
+          </div>
+        </div>
+      </div>
+      <figure class="quote-img">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="高清视频转免费版网站的画质预览与编码参数调节面板" loading="lazy" width="800" height="600">
+        <figcaption>参数面板在移动端自动折叠为分组卡片，单手也能完成设置。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="process">
+    <div class="container">
+      <h2>三步完成一次高清视频转码</h2>
+      <p>高清视频转免费版网站坚持把流程压到最短：选择素材、确认参数、等待完成。中途可以离开页面，任务会继续排队，返回后仍能看到进度。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>上传素材</h3>
+          <p>拖拽或点选视频文件，页面先读取时长与分辨率，并据此给出合理的默认输出档位，避免参数与实际素材不匹配。</p>
+        </div>
+        <div class="step">
+          <h3>确认输出</h3>
+          <p>选择目标格式、清晰度与压缩强度，系统同步显示预估体积。若体积超出限制，会直接提示可行的调整方向。</p>
+        </div>
+        <div class="step">
+          <h3>开始转码</h3>
+          <p>任务进入队列后实时更新进度，可暂停或取消。处理完成即出现下载按钮，同时支持复制分享链接。</p>
+        </div>
+        <div class="step">
+          <h3>下载与归档</h3>
+          <p>产物支持单独下载或打包获取。下载链接在有效期内可用，过期后需重新提交任务以生成新的链接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="background:#eaf3f7">
+    <div class="container">
+      <h2>适用人群与典型场景</h2>
+      <p>从个人内容创作者到企业内部培训部门，视频处理的诉求各不相同，但共同点是既希望文件体积可控，又不愿意牺牲观感。下面几类场景在日常使用中最常出现。</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="内容创作者在电脑前处理高清视频转码任务" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">个人创作者</span>
+            <h3>压缩素材以便多处备份</h3>
+            <p>拍摄完成后往往留下大量原始素材。通过统一的压缩参数把文件体积降到合理区间，既保留二次剪辑需要的画质余量，也能降低硬盘与云端存储的压力，节约长期归档成本。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="团队会议中讨论视频转码交付标准与流程" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">企业与团队</span>
+            <h3>统一交付规格减少返工</h3>
+            <p>不同成员提交的素材格式五花八门。用同一套预设批量转换，再按队列一次性打包下载，交付环节不必逐个确认参数，后期审核也更容易对照标准执行。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe?auto=format&fit=crop&w=800&q=80" alt="教师录制课程视频并进行高清压缩处理" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="tag">教育机构</span>
+            <h3>课程视频适配学习平台</h3>
+            <p>课程录像时间长、清晰度要求高。降采样与码率控制能让长视频顺利上传到学习平台，学生按需观看时缓冲更少，讲授画面中的板书与演示文字依然清楚可辨。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="news">
+    <div class="container">
+      <h2>技术资讯与实用解析</h2>
+      <p>围绕高清视频转免费版网站的常见问题，我们持续整理编码参数、文件体积与播放兼容性方面的实践记录，帮助使用者少走弯路。</p>
+      <div class="article-grid">
+        <article class="article">
+          <div class="meta">编码解析</div>
+          <h3>同样时长，为什么我的文件大一倍</h3>
+          <p>文件体积主要由码率、时长与音频配置决定。许多素材在拍摄时采用了较高的恒定质量参数，转码时改为平均码率模式，通常能在画质差异有限的情况下明显缩小体积。</p>
+        </article>
+        <article class="article">
+          <div class="meta">兼容性</div>
+          <h3>输出快，但设备不能播放的原因</h3>
+          <p>封装格式与视频编码是两件事。有些播放器能识别 MP4 容器，却不支持其中的旧编码。选择 H.264 搭配 AAC 的组合，在电脑、手机与电视上的兼容表现通常最稳。</p>
+        </article>
+        <article class="article">
+          <div class="meta">剪辑流程</div>
+          <h3>转码之后再剪辑还是先剪辑再转码</h3>
+          <p>素材量大时建议先完成剪辑再统一转码，可减少中间环节的多次压缩；若原始素材解码困难导致时间线卡顿，则可先用较低码率生成代理文件，再回到成片阶段输出。</p>
+        </article>
+        <article class="article">
+          <div class="meta">画质对比</div>
+          <h3>降分辨率为什么有时反而更糊</h3>
+          <p>缩放算法与源素材的锐度有关。对细节密集的画面使用平滑缩放更稳，对高对比文字画面则需适当降低压缩强度，否则文字边缘容易出现模糊与闪烁。</p>
+        </article>
+        <article class="article">
+          <div class="meta">音频处理</div>
+          <h3>音画不同步的三个常见来源</h3>
+          <p>可变帧率素材、采样率不一致与音轨延迟是主要原因。转码时统一帧率与采样率，并在输出前预览开头与结尾，可提前发现偏移，避免成片导出后返工。</p>
+        </article>
+        <article class="article">
+          <div class="meta">安全与隐私</div>
+          <h3>在线处理素材的安全边界</h3>
+          <p>涉及客户资料或未发布内容时，应优先选择处理完成后自动删除文件的平台，并确认下载链接存在有效期，同时避免在公共设备上保留会话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="faq">
+    <div class="container">
+      <h2>常见问题</h2>
+      <p style="text-align:center;max-width:46em;margin:0 auto 1.6rem">以下是使用高清视频转免费版网站时被问得最多的问题，点击标题即可展开查看。</p>
+      <div class="faq">
+        <details>
+          <summary>免费版的转码功能有哪些限制？</summary>
+          <p>免费额度覆盖格式转换、常规压缩与分辨率调整等核心能力，单个文件大小与每日任务数量设有上限。转码前页面会明确显示当前额度，超出后可以等待次日重置或调整压缩强度重新提交。</p>
+        </details>
+        <details>
+          <summary>转码后画质会不会明显下降？</summary>
+          <p>在合理的码率与档位设置下，观感差异对多数人并不明显。若对细节要求较高，建议采用恒定质量模式并保留较高的输出分辨率，先预览关键帧再决定是否进一步压缩。</p>
+        </details>
+        <details>
+          <summary>支持哪些输入和输出格式？</summary>
+          <p>常见的 MKV、MOV、AVI、MP4、WEBM 等容器均可作为输入。输出以 MP4 搭配 H.264 视频与 AAC 音频为主，这一组合在各类设备上的兼容性最好，也更便于后续在平台上传。</p>
+        </details>
+        <details>
+          <summary>可以一次处理多个视频吗？</summary>
+          <p>可以。批量队列支持一次提交多个文件并共用同一套参数，任务按顺序处理，完成后统一打包下载，适合成批交付或需要保持规格一致的项目。</p>
+        </details>
+        <details>
+          <summary>我上传的文件会被保存多久？</summary>
+          <p>源文件与转码产物在任务结束后会在限定时间内自动删除，下载链接为临时链接。建议在生成后尽快下载并归档到自有存储中，避免链接失效后需要重新提交任务。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="container">
+      <div class="cta" id="contact">
+        <h2>开始你的第一次高清转码</h2>
+        <p>无论是压缩存档、统一交付规格，还是为平台适配画幅，高清视频转免费版网站都能在浏览器中完成。遇到参数选择上的疑问，也可以通过下方入口提交使用反馈。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="shareBtn">复制页面链接</button>
+          <button class="btn btn-ghost" type="button" id="tipBtn">获取参数建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>高清视频转免费版网站</h4>
+        <p style="font-size:.88rem">专注于浏览器端的视频转码与高清压缩，让素材处理不再依赖复杂的本地环境，也不需要在体积与画质之间不断妥协。</p>
+      </div>
+      <div>
+        <h4>转码服务</h4>
+        <ul>
+          <li><a href="#services">封装格式互转</a></li>
+          <li><a href="#services">可控码率压缩</a></li>
+          <li><a href="#services">平台规格适配</a></li>
+          <li><a href="#services">队列式批量转码</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#process">使用流程说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">技术资讯</a></li>
+          <li><a href="#contact">反馈与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>提示</h4>
+        <ul>
+          <li>任务完成后请尽快下载</li>
+          <li>输出文件自动清理</li>
+          <li>建议使用较新版本浏览器</li>
+          <li>保持上传网络稳定</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 高清视频转免费版网站 · 在线视频转码与高清压缩服务</span>
+      <span>页面内容为演示用途，参数说明以实际界面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"高清视频转免费版网站",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"高清视频转免费版网站提供在线视频转码、高清视频压缩与格式转换服务，支持批量处理与多档清晰度输出。"
+    },
+    {
+      "@type":"Organization",
+      "name":"高清视频转免费版网站",
+      "url":"https://example.com/",
+      "description":"专注于浏览器端视频转码与高清压缩的平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"免费版的转码功能有哪些限制？","acceptedAnswer":{"@type":"Answer","text":"免费额度覆盖格式转换、常规压缩与分辨率调整等核心能力，单个文件大小与每日任务数量设有上限，转码前会在页面显示当前额度。"}},
+        {"@type":"Question","name":"转码后画质会不会明显下降？","acceptedAnswer":{"@type":"Answer","text":"在合理的码率与档位设置下观感差异较小，建议采用恒定质量模式并预览关键帧后再决定压缩强度。"}},
+        {"@type":"Question","name":"支持哪些输入和输出格式？","acceptedAnswer":{"@type":"Answer","text":"支持 MKV、MOV、AVI、MP4、WEBM 等输入容器，输出以 MP4 搭配 H.264 与 AAC 为主，兼容性更好。"}},
+        {"@type":"Question","name":"可以一次处理多个视频吗？","acceptedAnswer":{"@type":"Answer","text":"支持批量队列，一次提交多个文件共用同一套参数，完成后统一打包下载。"}},
+        {"@type":"Question","name":"上传的文件会被保存多久？","acceptedAnswer":{"@type":"Answer","text":"源文件与产物在任务结束后会自动删除，下载链接为临时链接，建议及时下载归档。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('navMenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选 + 关键词搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=card.getAttribute('data-key').toLowerCase();
+      var title=card.querySelector('h3').textContent.toLowerCase();
+      var text=card.querySelector('p').textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchKw=(kw===''||key.indexOf(kw)>-1||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      if(matchCat&&matchKw){card.style.display='';shown++;}
+      else{card.style.display='none';}
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      if(!btn.classList.contains('on')){
+        btn.classList.add('on');
+        span.textContent=n+1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，可在个人面板查看':'已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 参数建议提示 */
+  document.getElementById('tipBtn').addEventListener('click',function(){
+    showToast('建议：先选恒定质量，再按体积限制调整档位');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
